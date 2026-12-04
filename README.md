@@ -1,2 +1,2 @@
-# Cloud-Lab
-Cloud-Lab
+# CloudLab — milestone 1
+Install Docker Desktop (or Docker Engine with Compose v2). Run `docker compose up --build -d` and `docker compose ps`. Open http://localhost:8000/docs. POST /api/links with {"url":"https://example.com"}, open the returned short_url, then GET /api/links/{code}/stats. Health endpoints: /healthz (process), /readyz (Redis dependency). Run `docker compose logs -f api` for logs. Stop Redis with `docker compose stop redis`, check both health endpoints, then recover with `docker compose start redis`. `docker compose down` preserves the volume; `docker compose down -v` deletes data. Local learning only: no auth, TLS, abuse prevention or production durability guarantees. Versions are example pins, not a claim of latest or security-reviewed versions.
